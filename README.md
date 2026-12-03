@@ -8,7 +8,7 @@ Quadratic forms, lattices and the encompassing genera play an important role in 
 
 The SageMath file should hopefully provide a small suite of functions for anyone to randomly generate and explore positive definite quadratic form genera and also to see the associated Hecke operators. This file also contains a small experimental function to abuse Kneser's method to make a well structured move to an external genus with some predictable properties.
 
-This was a large independent project undertaken throughout the summer of '26. It is possible that some mistakes may have been made and if any are found, please do get in touch!
+This was a large independent project undertaken throughout the summer of '26 (a very busy summer for me). It is possible that some mistakes may have been made and if any are found, please do get in touch!
 
 
 # Files
